@@ -1,0 +1,20 @@
+DINK WITH PAOWIII (index.html), E-TRIKE NI PAOWIII (etrike.html) and TRUMPO NI PAOWIII (trumpo folder)
+Copyright (c) 2026 epsdizon. All rights reserved.
+
+You are welcome to play these games in your browser and to share links to them.
+
+You may not, without written permission from the owner:
+  - copy, download, extract, unlock or republish any part of them
+  - reuse their code, models, pictures, names, music or sounds in any other work
+  - host them, or a changed version of them, at any other address
+  - use any part of them to train or feed other software
+
+The files in the "game" folders are locked and work only on the original pages:
+https://epsdizon.github.io/dink-with-paowiii/
+
+Not ours, and free to use under their own licences:
+  - three.js, MIT licence, Copyright 2010-2023 three.js authors, https://threejs.org
+  - MQTT.js, MIT licence, and PeerJS, MIT licence, loaded from jsdelivr.net
+  - Bungee, Barlow, Chango, Figtree, Oleo Script and Dela Gothic One, SIL Open Font License 1.1, loaded from Google Fonts
+
+The other games in this repository have their own licence file in their folder.

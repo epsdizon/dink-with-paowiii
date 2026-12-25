@@ -1,0 +1,43 @@
+BIKE FLORIDABLANCA: what is open, and what is not
+
+Open, please reuse under these terms
+------------------------------------
+cars.bin, cars.json, cars_colour.webp, cars_colour_small.webp, cars_finish.webp
+  Seven passenger cars adapted from the car packs by comrade1280, licensed CC BY 4.0
+  https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: split into separate cars, simplified far versions, repainted, smaller pictures, Philippine plates.
+
+map-data.json
+  Streets, buildings, land use, water and place names derived from OpenStreetMap.
+  (c) OpenStreetMap contributors, Open Database License 1.0 (ODbL)
+  https://www.openstreetmap.org/copyright   https://opendatacommons.org/licenses/odbl/1-0/
+  Buildings not yet in OpenStreetMap: Google Open Buildings v3 and Microsoft Global ML Building Footprints (both ODbL),
+  taken from the Overture Maps release of 2026-12-16   https://overturemaps.org
+  Building heights: Google Open Buildings 2.5D Temporal, 2023 (CC BY 4.0)   https://sites.research.google/gr/open-buildings/temporal/
+  Shops and places: Overture Maps places theme (CDLA Permissive 2.0) and OpenStreetMap
+  Tree positions and heights: High Resolution Canopy Height Maps, Meta and World Resources Institute (CC BY 4.0)
+  Field colours: contains modified Copernicus Sentinel data 2026
+  Roof colours: checked against a drone picture by Michael Andrew Manalili, OpenAerialMap, 2017 (CC BY 4.0)
+  Changes: simplified, combined, corrected by hand and converted to game coordinates.
+  Terrain heights: AWS Terrain Tiles (SRTM and other public sources)
+  https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+../lib/three.module.min.js, ../lib/three.core.min.js
+  three.js, MIT licence, (c) 2010-2026 three.js authors   https://threejs.org
+
+Also used, public domain (CC0)
+------------------------------
+MakeHuman and its community packs: bodies, skins, hair, clothes   http://www.makehumancommunity.org
+Poly Haven: surfaces, plants, props, sky   https://polyhaven.com
+
+Looked at, not copied
+---------------------
+The look of landmarks, roads and bridges was modelled by eye after photographs of Floridablanca on Wikimedia Commons
+(mostly by Judgefloro, CC BY-SA 4.0 and CC0) and KartaView (CC BY-SA 4.0). None of the pictures are in the game.
+
+Not open
+--------
+Everything else is (c) 2026 Bike Floridablanca, all rights reserved: the game code and everything in ../game,
+including the bike, tricycle, jeepney, motorcycle, buildings, trees, streets, signs and sounds.
+Please do not copy, host or resell it. You are very welcome to share the link.
