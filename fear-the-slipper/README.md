@@ -11,4 +11,4 @@ Play: https://epsdizon.github.io/dink-with-paowiii/fear-the-slipper/
 
 A parody. All people, parties and offices are invented.
 
-(c) 2026 epsdizon. All rights reserved, see [LICENSE.txt](LICENSE.txt). [Privacy](privacy.html) - [Delete my data](delete-data.html)
+(c) 2026 Paowiii (github.com/epsdizon). All rights reserved, see [LICENSE.txt](LICENSE.txt). [Privacy](privacy.html) - [Delete my data](delete-data.html)

@@ -34,7 +34,8 @@
   <p>If you delete your data, your climbs disappear from every friends list. Your game name may stay on the devices of friends until they remove you; the game forgets it after three months without a climb of yours.</p>
 
   <h2>Playing with friends</h2>
-  <p>Your device talks directly to the devices of the players in your room. They receive your game name, your hero, what you do in the game, your chat messages and, for technical reasons, your internet address. To find each other, and when no direct line is possible, the game uses public relay servers; what passes them is encrypted. Chat is not stored.</p>
+  <p>Your device talks directly to the devices of the players in your room. They receive your game name, your hero, what you do in the game, your chat messages and, for technical reasons, your internet address. To find each other, and when no direct line is possible, the game uses our own room server and public relay servers; what passes them is encrypted. Chat is not stored.</p>
+  <p>Our own room server runs at Cloudflare, usually in a data center near the first player of the room. It sees your internet address and encrypted messages under a scrambled room name, but not your name, your player number or what is said in the room. It hands the messages on and stores nothing; we have switched off its log. Cloudflare itself uses internet addresses to deliver the messages and for security.</p>
   <p>When you open a room, or when the public servers do not answer, the game also uses our own meeting point, a database at Google in Singapore. It sees your internet address and encrypted messages under a scrambled room name, but not your name, your player number or what is said in the room. The messages are deleted after a few seconds; what a broken connection leaves behind is cleared when that part of the database is used again, usually within a day.</p>
 
   <h2>The website</h2>
@@ -58,6 +59,6 @@
 
   <h2>Contact</h2>
   <p>Questions or wishes: <b>epsdizon@gmail.com</b></p>
-  <p><small>Fear the Slipper is a parody. All people, parties and offices in it are invented.</small></p>
+  <p><small>&copy; 2026 Paowiii. All rights reserved. Fear the Slipper is a parody. All people, parties and offices in it are invented.</small></p>
 </main>
 </html>
