@@ -1,64 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy - Fear the Slipper</title>
-<style>
-  body { margin: 0; background: #14101f; color: #ece6f5; font: 17px/1.6 system-ui, sans-serif }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px }
-  h1 { font-size: 30px; line-height: 1.2; color: #ffd24a; margin: 0 0 4px } h2 { font-size: 20px; color: #ffd24a; margin: 32px 0 6px } p, ul { margin: 8px 0 } li { margin: 4px 0 } a { color: #8fd0ff } small { color: #b3a8c6 }
-</style>
-<main>
-  <h1>Privacy</h1>
-  <small>Fear the Slipper. Last change: 27 December 2026.</small>
-  <p><b>In short:</b> you can play without an account. If you sign in, your login, your progress and your best scores are stored, nothing more. No ads, no tracking, nothing is sold.</p>
-
-  <h2>Playing as a guest</h2>
-  <p>Your progress and your settings are stored in your own browser. We do not see them. If you delete the data of this website in your browser, they are gone. Safari deletes them by itself after seven days of use without a visit to the game.</p>
-  <p>If you open the online leaderboard, your browser asks Google's servers for the list.</p>
-
-  <h2>If you sign in with Google or with your email</h2>
-  <p>We use Firebase, a service of Google. It stores:</p>
-  <ul>
-    <li><b>Your login:</b> an ID number and your e-mail address. With Google also the name and the link to the profile picture that Google sends along. With email and password also your game name, for the greeting in our mails. Other players never see your real name, your e-mail address or your picture.</li>
-    <li><b>Your password,</b> if you use one: we never see it. Google's login service keeps only a scrambled form of it (a hash), from which the password cannot be read.</li>
-    <li><b>Mails:</b> you get one to confirm your e-mail address, and one when you ask for a new password. Google sends them for us. There is no advertising.</li>
-    <li><b>Your progress:</b> game name, gold, upgrades, records, what you have found. Only you can open it. The maker of the game could see it in the database, but has no reason to.</li>
-    <li><b>Your best climbs:</b> game name, hero, points, level, foes, time, zones, term, nights, number of players, start and date. <b>Everybody can see these on the leaderboard,</b> together with a random player number. So please choose a game name that does not give you away.</li>
-    <li><b>For security</b> Google notes your internet address (IP) and the kind of browser when you sign in, and keeps the address for a few weeks.</li>
-  </ul>
-  <p>Progress and scores are stored in Singapore, logins in the USA. We need this data to give you your progress on every device and to run the leaderboard. We do not pass it on to anybody else.</p>
-
-  <h2>Your friends list</h2>
-  <p>If you are signed in, the players in your room get your random player number, so that they can add you as a friend. An "Add me" link that you send contains this number and your game name. Your friends list is part of your progress; only you can see it. The names of the last players you climbed with stay on your device for a month.</p>
-  <p>If you delete your data, your climbs disappear from every friends list. Your game name may stay on the devices of friends until they remove you; the game forgets it after three months without a climb of yours.</p>
-
-  <h2>Playing with friends</h2>
-  <p>Your device talks directly to the devices of the players in your room. They receive your game name, your hero, what you do in the game, your chat messages and, for technical reasons, your internet address. To find each other, and when no direct line is possible, the game uses our own room server and public relay servers; what passes them is encrypted. Chat is not stored.</p>
-  <p>Our own room server runs at Cloudflare, usually in a data center near the first player of the room. It sees your internet address and encrypted messages under a scrambled room name, but not your name, your player number or what is said in the room. It hands the messages on and stores nothing; we have switched off its log. Cloudflare itself uses internet addresses to deliver the messages and for security.</p>
-  <p>When you open a room, or when the public servers do not answer, the game also uses our own meeting point, a database at Google in Singapore. It sees your internet address and encrypted messages under a scrambled room name, but not your name, your player number or what is said in the room. The messages are deleted after a few seconds; what a broken connection leaves behind is cleared when that part of the database is used again, usually within a day.</p>
-
-  <h2>The website</h2>
-  <p>The game is hosted on GitHub Pages. GitHub notes the internet addresses of visitors for security.</p>
-
-  <h2>How long, and how to delete it</h2>
-  <p>We keep your data until you delete it. In the game: click your name on the title screen, then <b>Delete my data</b>. Your progress, all your leaderboard entries and your login are deleted at once (a lock on the leaderboard stays, see the rules below); Google removes the login from its backups within 180 days. Other ways: <a href="delete-data.html">Delete my data</a>.</p>
-
-  <h2>Your rights</h2>
-  <p>You may ask what is stored about you, have it corrected or deleted, and complain to your data protection office. In the Philippines that is the National Privacy Commission (privacy.gov.ph).</p>
-
-  <h2 id="rules">Rules of the leaderboard</h2>
-  <ul>
-    <li>No insults, no hate and no real names of other people as a game name.</li>
-    <li>Entries that break this, or that cannot be true, are removed.</li>
-    <li>Whoever cheats can be locked out of the leaderboard. For that the random player number, a short reason and the date are stored. They stay stored after "Delete my data". Playing goes on as before.</li>
-    <li>A copy of a removed entry is kept for some months, so that a mistake can be undone.</li>
-    <li>The game is free and comes as it is, without any guarantee.</li>
-    <li>To sign in, also with your email, you must be old enough to have a Google account in your country.</li>
-  </ul>
-
-  <h2>Contact</h2>
-  <p>Questions or wishes: <b>paowiiilabs@gmail.com</b></p>
-  <p><small>&copy; 2026 Paowiii. All rights reserved. Fear the Slipper is a parody. All people, parties and offices in it are invented.</small></p>
-</main>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
+<title>Privacy: Fear the Slipper</title>
+<link rel="canonical" href="https://feartheslipper.paowiiilabs.com/play/privacy.html">
+<script>location.replace('https://feartheslipper.paowiiilabs.com/play/privacy.html' + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="2; url=https://feartheslipper.paowiiilabs.com/play/privacy.html">
+<style>body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; background: #0b0715; color: #ece6f5; font: 20px/1.6 system-ui, sans-serif } a { color: #ffd564 }</style>
+</head>
+<body><p>This page has moved.<br><a href="https://feartheslipper.paowiiilabs.com/play/privacy.html">Go on</a></p></body>
 </html>

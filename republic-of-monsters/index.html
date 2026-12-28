@@ -1,12 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
 <title>Fear the Slipper</title>
-<link rel="canonical" href="https://epsdizon.github.io/dink-with-paowiii/fear-the-slipper/"><meta name="robots" content="noindex">
-<script>location.replace('https://epsdizon.github.io/dink-with-paowiii/fear-the-slipper/' + location.search + location.hash)</script>
-<meta http-equiv="refresh" content="2; url=https://epsdizon.github.io/dink-with-paowiii/fear-the-slipper/">
+<link rel="canonical" href="https://feartheslipper.paowiiilabs.com/play/">
+<meta property="og:title" content="Fear the Slipper"><meta property="og:url" content="https://feartheslipper.paowiiilabs.com/"><meta property="og:image" content="https://feartheslipper.paowiiilabs.com/play/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<script>
+/* The game has moved. What this browser has saved for the old page goes along behind the #, which no server sees (src/moved.js takes it in). Nothing is deleted here. */
+(function () {
+  var to = 'https://feartheslipper.paowiiilabs.com/play/', hash = location.hash.replace(/^#/, ''), bag = {}, text = '';
+  try {
+    var save = localStorage.getItem('rom1'), own = ''; if (save) { try { own = JSON.parse(save).own || ''; } catch (e) { save = null; } }
+    if (save) bag[own ? 'rom1.' + own : 'rom1'] = save;
+    for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k === 'rom1.runs' || (/^rom1\.[A-Za-z0-9_-]{20,128}$/.test(k) && !bag[k])) bag[k] = localStorage.getItem(k); }
+    var pack = function (o) { return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+    text = Object.keys(bag).length ? pack(bag) : ''; if (text.length > 60000 && bag['rom1.runs']) { delete bag['rom1.runs']; text = pack(bag); }
+  } catch (e) { text = ''; }
+  if (/(^|&)(id_token|error)=/.test(hash)) hash = '';
+  location.replace(to + location.search + (hash || text ? '#' : '') + hash + (text ? (hash ? '&' : '') + 'moved=' + text : ''));
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="1; url=https://feartheslipper.paowiiilabs.com/play/"></noscript>
 <style>body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; background: #0b0715; color: #ece6f5; font: 20px/1.6 system-ui, sans-serif } a { color: #ffd564 }</style>
 </head>
-<body><p>Republic of Monsters is now called <b>Fear the Slipper</b>.<br><a href="https://epsdizon.github.io/dink-with-paowiii/fear-the-slipper/">Go on</a></p></body>
+<body><p>Fear the Slipper has its own home now.<br><a href="https://feartheslipper.paowiiilabs.com/play/">Go on</a></p></body>
 </html>
